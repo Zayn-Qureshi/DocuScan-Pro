@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="DocuScan Pro - Transform your document photos into professional PDFs with AI-powered scanning, automatic edge detection, perspective correction, and enhancement.">
+  <meta name="keywords"
+    content="document scanner, PDF converter, image to PDF, document cleaning, perspective correction">
+  <meta name="author" content="DocuScan Pro">
+
+  <!-- Open Graph / Social Media -->
+  <meta property="og:title" content="DocuScan Pro - Professional Document Scanning">
+  <meta property="og:description"
+    content="Transform messy document photos into clean, professional PDFs automatically.">
+  <meta property="og:type" content="website">
+
+  <title>DocuScan Pro - Transform Documents into Professional PDFs</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/logo.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Phosphor Icons -->
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo">
+        <img src="assets/logo_new.png" alt="DocuScan Pro Logo">
+        <span>DocuScan Pro</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#how-it-works">How It Works</a></li>
+        <li><a href="#demo">Try Demo</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+
+      <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle mobile menu">
+        <i class="ph ph-list"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-container">
+      <div class="hero-content">
+        <h1 class="hero-title">Transform Documents into Professional PDFs</h1>
+        <p class="hero-subtitle">AI-powered document scanning with automatic edge detection, perspective correction, and
+          enhancement. Turn any photo into a pristine PDF in seconds.</p>
+        <div class="hero-cta">
+          <a href="#demo" class="btn btn-primary">Try it Now - Free</a>
+          <a href="#how-it-works" class="btn btn-secondary">See How It Works</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="assets/hero.png" alt="Document transformation illustration showing messy paper becoming clean PDF">
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="section" id="features">
+    <div class="section-container">
+      <div class="section-header">
+        <h2 class="section-title">Powerful Features Built for Perfection</h2>
+        <p class="section-subtitle">Advanced AI and computer vision technology to deliver professional results every
+          time.</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card fade-in">
+          <div class="feature-icon"><i class="ph ph-corners-out"></i></div>
+          <h3 class="feature-title">Smart Edge Detection</h3>
+          <p class="feature-description">Automatically finds and crops document boundaries using advanced contour
+            detection algorithms. No manual cropping needed.</p>
+        </div>
+
+        <div class="feature-card fade-in">
+          <div class="feature-icon"><i class="ph ph-perspective"></i></div>
+          <h3 class="feature-title">Perspective Correction</h3>
+          <p class="feature-description">Fixes skewed and tilted documents with 4-point perspective transformation for a
+            perfect top-down view.</p>
+        </div>
+
+        <div class="feature-card fade-in">
+          <div class="feature-icon"><i class="ph ph-sun"></i></div>
+          <h3 class="feature-title">Shadow Removal</h3>
+          <p class="feature-description">Eliminates shadows and uneven lighting using advanced illumination
+            normalization techniques.</p>
+        </div>
+
+        <div class="feature-card fade-in">
+          <div class="feature-icon"><i class="ph ph-magic-wand"></i></div>
+          <h3 class="feature-title">CLAHE Enhancement</h3>
+          <p class="feature-description">Enhances local contrast adaptively while preventing noise amplification for
+            crystal-clear text.</p>
+        </div>
+
+        <div class="feature-card fade-in">
+          <div class="feature-icon"><i class="ph ph-faders"></i></div>
+          <h3 class="feature-title">Adaptive Thresholding</h3>
+          <p class="feature-description">Converts to crisp black & white using Gaussian-weighted adaptive methods for
+            varying lighting conditions.</p>
+        </div>
+
+        <div class="feature-card fade-in">
+          <div class="feature-icon"><i class="ph ph-file-pdf"></i></div>
+          <h3 class="feature-title">High-Quality PDFs</h3>
+          <p class="feature-description">Generates professional PDFs with lossless conversion, 300 DPI quality, and
+            optimized file sizes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works Section -->
+  <section class="section" id="how-it-works">
+    <div class="section-container">
+      <div class="section-header">
+        <h2 class="section-title">How It Works</h2>
+        <p class="section-subtitle">A sophisticated 8-step processing pipeline transforms your photos into professional
+          documents.</p>
+      </div>
+
+      <div class="steps-container">
+        <div class="step fade-in">
+          <div class="step-number">1</div>
+          <div class="step-content">
+            <h3>Upload Your Photo</h3>
+            <p>Take a photo of any document with your phone or camera. The quality will be automatically enhanced.</p>
+          </div>
+        </div>
+
+        <div class="step fade-in">
+          <div class="step-number">2</div>
+          <div class="step-content">
+            <h3>Edge Detection</h3>
+            <p>Our AI uses Canny edge detection with adaptive thresholds to find the document boundaries automatically.
+            </p>
+          </div>
+        </div>
+
+        <div class="step fade-in">
+          <div class="step-number">3</div>
+          <div class="step-content">
+            <h3>Perspective Correction</h3>
+            <p>4-point perspective transformation straightens skewed documents for a perfect rectangular view.</p>
+          </div>
+        </div>
+
+        <div class="step fade-in">
+          <div class="step-number">4</div>
+          <div class="step-content">
+            <h3>Shadow Removal</h3>
+            <p>Background lighting estimation and normalization eliminates shadows and uneven illumination.</p>
+          </div>
+        </div>
+
+        <div class="step fade-in">
+          <div class="step-number">5</div>
+          <div class="step-content">
+            <h3>Contrast Enhancement</h3>
+            <p>CLAHE (Contrast Limited Adaptive Histogram Equalization) improves text clarity without amplifying noise.
+            </p>
+          </div>
+        </div>
+
+        <div class="step fade-in">
+          <div class="step-number">6</div>
+          <div class="step-content">
+            <h3>Adaptive Thresholding</h3>
+            <p>Gaussian-weighted adaptive thresholding creates crisp black & white text perfect for documents.</p>
+          </div>
+        </div>
+
+        <div class="step fade-in">
+          <div class="step-number">7</div>
+          <div class="step-content">
+            <h3>Noise Removal & Sharpening</h3>
+            <p>Morphological operations remove noise while unsharp masking enhances text edges for maximum clarity.</p>
+          </div>
+        </div>
+
+        <div class="step fade-in">
+          <div class="step-number">8</div>
+          <div class="step-content">
+            <h3>PDF Generation</h3>
+            <p>Lossless conversion to PDF format with A4 layout, 300 DPI quality, and minimal file size.</p>
+          </div>
+          <h2 class="section-title">Powered by Advanced Technology</h2>
+          <p class="section-subtitle">Built with industry-leading computer vision and image processing libraries.</p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card fade-in">
+            <div class="feature-icon"><i class="ph ph-code"></i></div>
+            <h3 class="feature-title">Python Backend</h3>
+            <p class="feature-description">Robust processing pipeline built with Python 3.8+ for reliability and
+              performance.</p>
+          </div>
+
+          <div class="feature-card fade-in">
+            <div class="feature-icon"><i class="ph ph-eye"></i></div>
+            <h3 class="feature-title">OpenCV</h3>
+            <p class="feature-description">Industry-standard computer vision library powers our edge detection and image
+              processing.</p>
+          </div>
+
+          <div class="feature-card fade-in">
+            <div class="feature-icon"><i class="ph ph-function"></i></div>
+            <h3 class="feature-title">NumPy</h3>
+            <p class="feature-description">Fast numerical operations for efficient image transformations and matrix
+              calculations.</p>
+          </div>
+
+          <div class="feature-card fade-in">
+            <div class="feature-icon"><i class="ph ph-check-circle"></i></div>
+            <h3 class="feature-title">Production Ready</h3>
+            <p class="feature-description">Comprehensive error handling, validation, and debugging capabilities for
+              professional use.</p>
+          </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 3rem;">
+          <h3 style="margin-bottom: 1rem;">Open Source & Extensible</h3>
+          <p style="color: var(--color-text-muted); max-width: 700px; margin: 0 auto 2rem;">
+            DocuScan Pro is built on open-source technologies and designed for easy integration. Use the Python API
+            programmatically, extend the pipeline with custom processing steps, or integrate with your existing
+            workflows.
+          </p>
+          <a href="#demo" class="btn btn-primary">Get Started Now</a>
+        </div>
+      </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <h3>DocuScan Pro</h3>
+          <p>Transform your document photos into professional PDFs with AI-powered scanning and enhancement technology.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <h4>Product</h4>
+          <ul>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="#demo">Try Demo</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="#documentation">Documentation</a></li>
+            <li><a href="#api">API Reference</a></li>
+            <li><a href="#examples">Examples</a></li>
+            <li><a href="#support">Support</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#blog">Blog</a></li>
+            <li><a href="#privacy">Privacy Policy</a></li>
+            <li><a href="#terms">Terms of Service</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 DocuScan Pro. Made with ❤️ for the document digitization community.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+
+</html>
